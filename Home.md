@@ -1,1 +1,2 @@
 Welcome to the NDArray wiki!
+This repository contains the code of an N-dimensional array library for C++ based on STL vectors. Operations like increasing or reducing or reshaping the dimensions are very efficient. The library uses one-dimensional strided arrays under the hood to achieve this functionality.
